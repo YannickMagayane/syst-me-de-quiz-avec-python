@@ -1,37 +1,37 @@
 # Quiz PTS
 
-Application de quiz en ligne : cours, questions, réponses et suivi de la progression.
+Online quiz app: courses, questions, answers and progress tracking.
 
-## Fonctionnalités
+## Features
 
-- Cours et questions
-- Réponses des utilisateurs
-- Suivi des quiz terminés
+- Courses and questions
+- User answers
+- Completed quiz tracking
 
-## Technologies
+## Tech stack
 
 Django, SQLite
 
-## Lancer le projet en local
+## Run it locally
 
 ```bash
 git clone https://github.com/YannickMagayane/syst-me-de-quiz-avec-python.git
 cd syst-me-de-quiz-avec-python/quiz
 python3 -m venv .venv && source .venv/bin/activate
-pip install django  # aucune liste de dépendances dans le dépôt
+pip install django  # the repository has no dependency list
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
 ```
 
-## Organisation du code
+## Code layout
 
 - `quiz/`
 
-## Auteur
+## Author
 
-**Yannick Magayane**, ingénieur logiciel et data scientist à Lubumbashi (RD Congo)
+**Yannick Magayane**, software engineer and data scientist in Lubumbashi, DR Congo
 
-- E-mail : [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
-- LinkedIn : [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
-- GitHub : [YannickMagayane](https://github.com/YannickMagayane)
+- Email: [yannickmagayaneyannick@gmail.com](mailto:yannickmagayaneyannick@gmail.com)
+- LinkedIn: [yannick-magayane](https://www.linkedin.com/in/yannick-magayane-8509ba1ab/)
+- GitHub: [YannickMagayane](https://github.com/YannickMagayane)
